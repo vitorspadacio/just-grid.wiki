@@ -5,3 +5,4 @@
 
 ## Variables
 [$just-grid](https://github.com/vsp193/just-grid/wiki/$just-grid)
+[$breakpoints](https://github.com/vsp193/just-grid/wiki/$breakpoints)

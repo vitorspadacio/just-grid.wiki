@@ -1,5 +1,3 @@
-# row()
-
 Create a grid row using `display: flex`. The row() needs exactly the gap that will be used for the columns to adjust correctly the row disposition. If no `$grid` passed, will use the global default `$just-grid` map.
 
 ## Arguments

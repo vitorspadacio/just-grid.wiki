@@ -1,4 +1,4 @@
-# Mixins
-- [row()](https://github.com/vsp193/just-grid/wiki/row())
-- [column()](https://github.com/vsp193/just-grid/wiki/column())
-- [media()](https://github.com/vsp193/just-grid/wiki/media())
+## Mixins
+[row()](https://github.com/vsp193/just-grid/wiki/row())<br>
+[column()](https://github.com/vsp193/just-grid/wiki/column())<br>
+[media()](https://github.com/vsp193/just-grid/wiki/media())<br>

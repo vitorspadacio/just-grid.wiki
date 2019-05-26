@@ -1,4 +1,4 @@
-Create a grid column using a total columns base calculation.
+Create a grid column.
 
 ## Arguments
 

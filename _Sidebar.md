@@ -4,5 +4,5 @@
 [media()](https://github.com/vsp193/just-grid/wiki/media())<br>
 
 ## Variables
-[$just-grid](https://github.com/vsp193/just-grid/wiki/$just-grid)
+[$just-grid](https://github.com/vsp193/just-grid/wiki/$just-grid)<br>
 [$breakpoints](https://github.com/vsp193/just-grid/wiki/$breakpoints)

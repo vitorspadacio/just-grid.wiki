@@ -17,7 +17,7 @@ $custom1: (media: 576px);
 $custom2: (columns: 6, gap: 2rem, media: 768px);
 $custom3: (columns: 6, gap: 2rem, media: "(max-width: 1280)");
 
-.column {
+.element {
     @include media($custom1, $custom2, $custom3) {
         @include column(6);
     }
@@ -28,21 +28,21 @@ CSS output:
 
 ```css
 @media only screen and (min-width: 576px) {
-    .column {
+    .element {
         margin-left: 1rem;
         width: calc(0.5 * 100% - 1rem);
     }
 }
 
 @media only screen and (min-width: 768px) {
-    .column {
+    .element {
         margin-left: 2rem;
         width: calc(1 * 100% - 2rem);
     }
 }
 
 @media (max-width: 1280) {
-    .column {
+    .element {
         margin-left: 2rem;
         width: calc(1 * 100% - 2rem);
     }
